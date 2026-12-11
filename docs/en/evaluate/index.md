@@ -87,6 +87,7 @@ In the research world, many measurement tools (scales) with established reliabil
 |-------|-----------------|----------|
 | [**AttrakDiff**](https://www.attrakdiff.de/index-en.html) | Pragmatic and hedonic quality of products | A classic UX scale evaluating both usability and attractiveness |
 | [**UEQ / UEQ-S**](https://www.ueq-online.org/) ([survey sample](https://forms.gle/4FhLjZGfVuAUm4u56)) | Overall UX | The 8-item short version (UEQ-S) is quick and easy to administer |
+| [**UES / UES-SF**](https://doi.org/10.1016/j.ijhcs.2018.01.004) | User engagement (depth of absorption and involvement in an experience) | Evaluates four factors: focused attention (FA), perceived usability (PU), aesthetic appeal (AE), and reward (RW). The 12-item short form (UES-SF) uses a 5-point scale and suits experiments that repeat ratings across multiple conditions |
 | **SAM** ([survey sample](https://docs.google.com/forms/d/e/1FAIpQLScWdaTtI_owkrPHgYtuEQ3K04oPTCGoOkwQx-ISzsYszVpsHg/viewform)) | Emotion (valence, arousal) | Responses are given using illustrations (manikins) rather than words, making it language-independent |
 | **POMS2** | Negative mood states | Measures multiple dimensions of negative mood including tension, depression, anger, fatigue, and confusion |
 | **Temporal Dominance of Emotion** | Temporal changes in emotion | Captures how emotions shift over time during an experience |
