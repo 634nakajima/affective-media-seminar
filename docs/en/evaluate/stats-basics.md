@@ -20,7 +20,7 @@ If you feel that "the version with vibration is more powerful," you need to answ
 - **How large** is the difference?
 - Is the difference **hard to explain by chance**?
 
-Even if five people give average ratings of 4.2 and 4.8, five other people might reverse the result. Statistics is a tool for estimating how far a difference observed in a limited group can be trusted.
+Suppose five people try a version without vibration and a version with vibration, rate the power of each on a 7-point scale, and give average ratings of 4.2 without and 4.8 with vibration. Even so, five other people might reverse the result. Statistics is a tool for estimating how far a difference observed in a limited group can be trusted.
 
 Statistics has two main roles:
 
