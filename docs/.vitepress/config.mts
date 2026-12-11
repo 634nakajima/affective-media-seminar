@@ -59,6 +59,15 @@ export default defineConfig({
               ]
             },
             {
+              text: '統計学入門',
+              items: [
+                { text: '統計の基礎：データと記述統計', link: '/ja/evaluate/stats-basics' },
+                { text: '推測統計の考え方：p値と効果量', link: '/ja/evaluate/stats-inference' },
+                { text: '検定の選び方と使い方', link: '/ja/evaluate/stats-tests' },
+                { text: 'ゼミ演習：Excelとjamovi', link: '/ja/evaluate/stats-exercise' }
+              ]
+            },
+            {
               text: 'つたえる',
               items: [
                 { text: 'キャプション・展示', link: '/ja/communicate/' },
@@ -120,6 +129,15 @@ export default defineConfig({
                 { text: 'Artwork Evaluation', link: '/en/evaluate/artwork' },
                 { text: 'Everyday Evaluation', link: '/en/evaluate/everyday' },
                 { text: 'Reflexive Thematic Analysis (RTA)', link: '/en/evaluate/rta' }
+              ]
+            },
+            {
+              text: 'Intro to Statistics',
+              items: [
+                { text: 'Basics: Data & Descriptive Statistics', link: '/en/evaluate/stats-basics' },
+                { text: 'Inference: p-values & Effect Sizes', link: '/en/evaluate/stats-inference' },
+                { text: 'Choosing & Using Tests', link: '/en/evaluate/stats-tests' },
+                { text: 'Exercise: Excel & jamovi', link: '/en/evaluate/stats-exercise' }
               ]
             },
             {

@@ -87,6 +87,7 @@ In the research world, many measurement tools (scales) with established reliabil
 |-------|-----------------|----------|
 | [**AttrakDiff**](https://www.attrakdiff.de/index-en.html) | Pragmatic and hedonic quality of products | A classic UX scale evaluating both usability and attractiveness |
 | [**UEQ / UEQ-S**](https://www.ueq-online.org/) ([survey sample](https://forms.gle/4FhLjZGfVuAUm4u56)) | Overall UX | The 8-item short version (UEQ-S) is quick and easy to administer |
+| [**UES / UES-SF**](https://doi.org/10.1016/j.ijhcs.2018.01.004) | User engagement (depth of absorption and involvement in an experience) | Evaluates four factors: focused attention (FA), perceived usability (PU), aesthetic appeal (AE), and reward (RW). The 12-item short form (UES-SF) uses a 5-point scale and suits experiments that repeat ratings across multiple conditions |
 | **SAM** ([survey sample](https://docs.google.com/forms/d/e/1FAIpQLScWdaTtI_owkrPHgYtuEQ3K04oPTCGoOkwQx-ISzsYszVpsHg/viewform)) | Emotion (valence, arousal) | Responses are given using illustrations (manikins) rather than words, making it language-independent |
 | **POMS2** | Negative mood states | Measures multiple dimensions of negative mood including tension, depression, anger, fatigue, and confusion |
 | **Temporal Dominance of Emotion** | Temporal changes in emotion | Captures how emotions shift over time during an experience |
@@ -110,6 +111,10 @@ To more deeply understand evaluation results, we use the following comparison an
 
 - **ANOVA (Analysis of Variance)** --- A method for testing whether there are statistically significant differences in the means of 3 or more groups. For example, you can test whether there are differences in impression ratings among Works A, B, and C. For comparing 2 groups, use a t-test
 - **Factor Analysis** --- A method for organizing the many adjective-pair ratings obtained from the SD method and identifying a small number of underlying factors (categories). For example, if "bright," "vivid," and "flashy" cluster together, you might name it the "activity" factor
+
+::: tip Intro to Statistics
+Data types and descriptive statistics, p-values and effect sizes, choosing a test, and a hands-on exercise with Excel and jamovi are covered in [Intro to Statistics](/en/evaluate/stats-basics).
+:::
 
 ### Data Exploration Methods
 
