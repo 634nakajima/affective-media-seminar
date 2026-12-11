@@ -62,7 +62,7 @@ For single-item ratings or small samples, reporting the median as well, or using
 | **Median** | Middle value when sorted | `MEDIAN` | Robust to outliers. Usable with ordinal data |
 | **Mode** | Most frequent value | `MODE.SNGL` | Usable with nominal data |
 
-![One long-staying visitor pulls the mean](/images/stats/mean-outlier.webp)
+![One visitor stays absorbed in an interactive work](/images/stats/mean-outlier.webp)
 
 **Example: time spent at an interactive work**
 
