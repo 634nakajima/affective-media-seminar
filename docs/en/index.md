@@ -62,7 +62,7 @@ features:
    Construction and analysis of environments where sensory interest and reflective ("thought-provoking") interest are explored and emerge through the experiencer's actions (interaction with devices).
 3. **"Digital Kineticism"**
    Construction of environments where materialized information, informatized matter, and experiencers mutually interact and co-constitute through "movement" as a medium.
-4. **"Hapsonic Art"**
+4. **"Hapsonics"**
    Exploration and practice of the significance of tactile sensation in acoustic expression (a derivative theme of "Crossmodal Affectivity").
 
 ::: tip

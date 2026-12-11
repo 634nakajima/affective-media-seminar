@@ -30,6 +30,17 @@ export default defineConfig({
               ]
             },
             {
+              text: '4つの柱の学術的土台',
+              collapsed: false,
+              items: [
+                { text: '概要', link: '/ja/research/pillars/' },
+                { text: 'Crossmodal/Multimodal Affectivity', link: '/ja/research/pillars/crossmodal' },
+                { text: 'Enactive Affectivity', link: '/ja/research/pillars/enactive' },
+                { text: 'Digital Kineticism', link: '/ja/research/pillars/kineticism' },
+                { text: 'Hapsonics', link: '/ja/research/pillars/hapsonics' }
+              ]
+            },
+            {
               text: 'つくる',
               items: [
                 { text: '作品制作コンセプト', link: '/ja/create/' },
@@ -89,6 +100,17 @@ export default defineConfig({
                 { text: 'Keywords & Fields', link: '/en/research/' },
                 { text: 'Group Work', link: '/en/research/groupwork' },
                 { text: 'Case Studies & Paper Reading', link: '/en/research/survey' }
+              ]
+            },
+            {
+              text: 'Foundations of the Four Pillars',
+              collapsed: false,
+              items: [
+                { text: 'Overview', link: '/en/research/pillars/' },
+                { text: 'Crossmodal/Multimodal Affectivity', link: '/en/research/pillars/crossmodal' },
+                { text: 'Enactive Affectivity', link: '/en/research/pillars/enactive' },
+                { text: 'Digital Kineticism', link: '/en/research/pillars/kineticism' },
+                { text: 'Hapsonics', link: '/en/research/pillars/hapsonics' }
               ]
             },
             {

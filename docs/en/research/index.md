@@ -4,6 +4,10 @@
 
 The themes covered in this lab span a wide range of areas related to human senses and sensibility. Below are the main keywords and their meanings.
 
+::: tip Want to go deeper?
+The academic foundations of the lab's four pillars (Crossmodal/Multimodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics) are summarized in [Foundations of the Four Pillars](./pillars/).
+:::
+
 ### The Five Senses and Cross-Sensory Interaction
 
 We normally perceive the world through the five senses: vision, hearing, touch, smell, and taste. This lab focuses particularly on phenomena where multiple senses influence each other.
@@ -57,6 +61,8 @@ Crossmodal effects are actually present everywhere in daily life:
 | **BrainPort** | Assistive Tech | A device that converts camera images into electrical stimulation patterns on the tongue, enabling visually impaired people to "see with their tongue" |
 | **VEST** | Assistive Tech | A vest-type device that converts sound into vibration patterns, enabling hearing-impaired people to "feel sound with their body" |
 
+For the ideas behind crossmodal effects, such as multisensory integration and crossmodal correspondences, see [Crossmodal/Multimodal Affectivity](./pillars/crossmodal).
+
 ### Affective Information and Impressions
 
 ![Affective information and impressions](/images/research/kansei-impression.png)
@@ -70,6 +76,8 @@ Crossmodal effects are actually present everywhere in daily life:
 ![Enactivism](/images/research/enactivism.png)
 
 - **Enactivism** --- The idea that "perception is not the passive reception of information, but emerges only through one's own actions." For example, you cannot know the weight of a cup without lifting it. In other words, **action gives rise to perception, and perception gives rise to the next action** --- this cyclical process is the essence of perception. In interactive art, this provides the theoretical foundation for the idea that the meaning of a work only emerges when the experiencer "touches" or "moves" it.
+
+For the origins of enactivism and its extension to emotion and affect, see [Enactive Affectivity](./pillars/enactive).
 
 ### Academic Fields
 
