@@ -81,6 +81,9 @@ Use this when different people experienced each condition. **Student's t-test** 
 
 When comparing three or more conditions, such as "no / weak / strong vibration," avoid running many t-tests.
 
+
+![Throw at enough targets and one will be hit by chance](/images/stats/multiple-comparisons.webp)
+
 ::: warning Repeated tests inflate false positives
 Running three tests at the 5% level raises the chance that at least one is "significant" by luck to about 14% (1 − 0.95³). Test all 20 adjective pairs of an SD-method questionnaire and you will usually find one "significant" pair even with no real differences.
 :::
@@ -118,6 +121,15 @@ The **correlation coefficient r** expresses the strength of a linear relationshi
 Use the demo below to see how sample size and outliers change r.
 
 <CorrelationDemo />
+
+
+![Ice cream sales and heatstroke both rise with summer heat](/images/stats/correlation-causation.webp)
+
+**Example: ice cream and heatstroke**
+
+Collect daily data for a year in a town, and "ice cream sales" and "people hospitalized for heatstroke" show a strong positive correlation. Eating ice cream does not cause heatstroke, of course. Both rise because of a third factor, **high temperature**. Such a hidden factor is called a **confounder**.
+
+In artwork evaluation too, if "people who stayed longer gave higher ratings," correlation alone cannot tell whether staying longer raised the ratings or whether people already interested in the work both stayed longer and rated it higher.
 
 ::: warning Reading correlations
 - **Correlation is not causation**: even if people who felt more power were more immersed, power is not necessarily the cause of immersion.

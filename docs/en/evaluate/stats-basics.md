@@ -13,6 +13,8 @@ This is an introduction to reading the numbers you collect in artwork evaluation
 
 ## Why statistics?
 
+![Visitors react in different ways](/images/stats/why-statistics.webp)
+
 If you feel that "the version with vibration is more powerful," you need to answer two questions before you can claim it as research:
 
 - **How large** is the difference?
@@ -32,6 +34,8 @@ Every analysis starts with **looking closely at your data** through descriptive 
 ---
 
 ## Types of data (levels of measurement)
+
+![Four levels of measurement: nominal, ordinal, interval, ratio](/images/stats/measurement-levels.webp)
 
 What you can calculate depends on what kind of numbers you measured. This is called the **level of measurement**.
 
@@ -58,13 +62,33 @@ For single-item ratings or small samples, reporting the median as well, or using
 | **Median** | Middle value when sorted | `MEDIAN` | Robust to outliers. Usable with ordinal data |
 | **Mode** | Most frequent value | `MODE.SNGL` | Usable with nominal data |
 
-For example, if experience times are 30, 35, 40, 45 and 300 seconds, the mean is 90 s but the median is 40 s. One person who played for a long time makes the mean unrepresentative of a typical visitor.
+![One long-staying visitor pulls the mean](/images/stats/mean-outlier.webp)
+
+**Example: time spent at an interactive work**
+
+Suppose five visitors spent 30, 35, 40, 45 and 300 seconds. Four left within a minute, but one played, absorbed, for five minutes.
+
+- Mean: (30 + 35 + 40 + 45 + 300) ÷ 5 = **90 s**
+- Median: the middle value when sorted = **40 s**
+
+The mean of 90 s is close to nobody's actual time. With outliers like this, the median better represents a typical visitor. At the same time, "one person was completely absorbed" is itself an important finding for the work. Rather than discarding outliers right away, ask why they happened.
 
 ---
 
 ## Dispersion: the "spread" of the data
 
 Two conditions with the same mean can mean very different things: everyone may have given similar ratings, or opinions may have been sharply divided.
+
+![Same mean: a uniform audience and a divided audience](/images/stats/spread.webp)
+
+**Example: two works with a mean of 4.0**
+
+| Work | Five ratings (7-point) | Mean | SD |
+|------|-----------------------|------|-----|
+| Work A | 4, 4, 4, 4, 4 | 4.0 | 0.00 |
+| Work B | 1, 1, 4, 7, 7 | 4.0 | 3.00 |
+
+Both have a mean of 4.0, but Work A is "okay for everyone," while Work B splits people into passionate fans and those who dislike it. Looking only at the mean misses this difference.
 
 - **Standard deviation (SD)**: how far, on average, values lie from the mean. In Excel, `STDEV.S`
 - **Range**: maximum − minimum, from `MAX` and `MIN`
