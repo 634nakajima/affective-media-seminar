@@ -24,3 +24,95 @@
   line-height: 1.4 !important;
   white-space: pre-line !important;
 }
+
+/* 統計デモ（インタラクティブ図） */
+.stats-demo {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 20px 0;
+  background: var(--vp-c-bg-soft);
+}
+.stats-demo-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.stats-demo-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 8px 0;
+}
+.stats-demo-svg.square {
+  max-width: 300px;
+}
+.stats-demo-flex {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.stats-demo-svg .grid { stroke: var(--vp-c-divider); stroke-width: 1; }
+.stats-demo-svg .axis { stroke: var(--vp-c-text-2); stroke-width: 1; }
+.stats-demo-svg .frame { fill: var(--vp-c-bg); stroke: var(--vp-c-divider); }
+.stats-demo-svg .axis-label { fill: var(--vp-c-text-2); font-size: 11px; text-anchor: middle; }
+.stats-demo-svg .row-label { fill: var(--vp-c-text-1); font-size: 12px; }
+.stats-demo-svg .dot-a { fill: #3b82f6; fill-opacity: 0.6; }
+.stats-demo-svg .dot-b { fill: #f97316; fill-opacity: 0.6; }
+.stats-demo-svg .dot-out { fill: #dc2626; }
+.stats-demo-svg .mean-mark { fill: var(--vp-c-text-1); }
+.stats-demo-svg .mean-line { stroke: var(--vp-c-text-1); stroke-width: 2; }
+.stats-demo-svg .sd-bar { stroke: var(--vp-c-text-1); stroke-width: 2.5; }
+.stats-demo-svg .bar { fill: #94a3b8; }
+.stats-demo-svg .bar-sig { fill: #dc2626; }
+.stats-demo-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+  margin: 8px 0;
+  font-size: 14px;
+}
+.stats-demo-controls.vertical {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.stats-demo-controls label {
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+}
+.stats-demo-controls label.check {
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+}
+.stats-demo-controls button {
+  border: 1px solid var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: 13px;
+}
+.stats-demo-controls button:hover {
+  background: var(--vp-c-brand-soft);
+}
+.stats-demo-controls button.secondary {
+  border-color: var(--vp-c-divider);
+  color: var(--vp-c-text-2);
+}
+.stats-demo-table {
+  font-size: 14px;
+  margin: 8px 0 !important;
+}
+.stats-demo-note {
+  font-size: 14px;
+  margin: 6px 0 !important;
+  line-height: 1.7;
+}
+.stats-demo-note.big {
+  font-size: 18px;
+}
+.stats-demo .sig {
+  color: #dc2626;
+}
