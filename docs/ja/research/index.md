@@ -61,7 +61,7 @@
 | **BrainPort** | 福祉 | カメラ映像を舌への電気刺激パターンに変換し，視覚障害者が「舌で見る」ことを可能にするデバイス |
 | **VEST** | 福祉 | 音を振動パターンに変換するベスト型デバイス．聴覚障害者が音を「体で感じる」ことを可能にする |
 
-クロスモーダル効果の背景にある多感覚統合やクロスモーダル対応の考え方は [Crossmodal/Multimodal Affectivity](./pillars/crossmodal) で詳しく解説しています．
+クロスモーダル効果の背景にある多感覚統合や感覚間協応の考え方は [Crossmodal/Multimodal Affectivity](./pillars/crossmodal) で詳しく解説しています．
 
 ### 感性情報と印象
 
