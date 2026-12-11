@@ -87,6 +87,7 @@ UXとは，製品やサービス，アート作品などを使ったり体験し
 |------|-----------|------|
 | [**AttrakDiff**](https://www.attrakdiff.de/index-en.html) | 製品の実用的品質・感性的品質 | UXの古典的な尺度．実用性と魅力の両面を評価 |
 | [**UEQ / UEQ-S**](https://www.ueq-online.org/)（[アンケートサンプル](https://forms.gle/4FhLjZGfVuAUm4u56)） | UX全般 | 8項目の短縮版（UEQ-S）は手軽に実施可能 |
+| [**UES / UES-SF**](https://doi.org/10.1016/j.ijhcs.2018.01.004) | ユーザエンゲージメント（体験への没頭・関与の度合い） | 集中（FA），使いやすさ（PU），美的魅力（AE），報酬感（RW）の4因子で評価．12項目の短縮版（UES-SF）は5段階で回答でき，複数条件を繰り返し評価する実験にも向く |
 | **SAM**（[アンケートサンプル](https://docs.google.com/forms/d/e/1FAIpQLScWdaTtI_owkrPHgYtuEQ3K04oPTCGoOkwQx-ISzsYszVpsHg/viewform)） | 感情（快不快・覚醒度） | 言葉ではなくイラスト（マニキン）で直感的に回答する．言語に依存しないのが利点 |
 | **POMS2** | ネガティブな気分 | 緊張，抑うつ，怒り，疲労，混乱などのネガティブ気分を多面的に測定 |
 | **Temporal Dominance of Emotion** | 感情の経時変化 | 体験中の感情がどのように移り変わったかを時系列で捉える |
