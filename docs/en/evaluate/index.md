@@ -112,6 +112,10 @@ To more deeply understand evaluation results, we use the following comparison an
 - **ANOVA (Analysis of Variance)** --- A method for testing whether there are statistically significant differences in the means of 3 or more groups. For example, you can test whether there are differences in impression ratings among Works A, B, and C. For comparing 2 groups, use a t-test
 - **Factor Analysis** --- A method for organizing the many adjective-pair ratings obtained from the SD method and identifying a small number of underlying factors (categories). For example, if "bright," "vivid," and "flashy" cluster together, you might name it the "activity" factor
 
+::: tip Intro to Statistics
+Data types and descriptive statistics, p-values and effect sizes, choosing a test, and a hands-on exercise with Excel and jamovi are covered in [Intro to Statistics](/en/evaluate/stats-basics).
+:::
+
 ### Data Exploration Methods
 
 - **Conjoint Analysis** --- A method for identifying which elements (color, material, shape, etc.) among the multiple components of a product or service, and to what degree, influence preference. It yields insights like "color has the greatest influence on preference"
