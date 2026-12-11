@@ -13,6 +13,8 @@ Using fictional artwork-evaluation data, this exercise walks through the whole p
 
 ## Scenario and data
 
+![A participant experiencing a sound work with vibration](/images/stats/exercise-setup.webp)
+
 Fictional data from a sound artwork with tactile vibration, experienced under three conditions:
 
 | Condition | Description |

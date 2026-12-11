@@ -13,6 +13,8 @@ The 20 people who took part in your seminar experiment are a tiny part of "every
 
 ## Population and sample
 
+![A sample drawn from the population joins the experiment](/images/stats/population-sample.webp)
+
 | Term | Meaning | Example |
 |------|---------|---------|
 | **Population** | The whole group you want to know about | Everyone who might experience the work |
@@ -36,6 +38,18 @@ A test follows a procedure similar to proof by contradiction:
 
 The threshold 0.05 is called the **significance level (α)**.
 
+![A coin that keeps landing on the same side](/images/stats/coin-flip.webp)
+
+**Example: flipping a coin**
+
+A friend says "this is an ordinary coin" and flips it ten times. It lands heads all ten times.
+
+1. Null hypothesis: "This is an ordinary coin that lands heads and tails equally often."
+2. The probability of ten heads in a row with an ordinary coin is (1/2)¹⁰ = 1/1024 ≈ **0.001** (one-sided).
+3. Rather than believing something this rare happened by chance, it is more natural to conclude "this is not an ordinary coin."
+
+Three heads in a row (probability 1/8 = 0.125) can easily happen by chance, so you could not claim the coin is unusual. A test is a procedure for judging, with numbers, whether a result is "too rare to be chance."
+
 ### Reading p-values correctly
 
 p-values are easy to misread. Keep these in mind:
@@ -48,6 +62,10 @@ p-values are easy to misread. Keep these in mind:
 | Significant means important | Statistical significance and practical or artistic importance are separate questions |
 
 ### Two kinds of error
+
+![A smoke alarm that rings for toast, and one that stays silent with real smoke](/images/stats/two-errors.webp)
+
+A smoke alarm makes this easy to picture. An alarm that rings over slightly burnt toast is a **false positive (Type I error)**; one that stays silent when there is real smoke is a **miss (Type II error)**. Raising sensitivity reduces misses but increases false alarms, and lowering it does the reverse. In testing, we keep the false-alarm rate at 5% and collect enough participants to reduce misses.
 
 | | No real difference | Real difference |
 |---|---|---|
@@ -102,7 +120,9 @@ The required sample size depends on the **expected effect size** and the **desig
 | Medium (d = 0.5) | about 34 | about 64 per condition |
 | Small (d = 0.2) | about 200 | about 400 per condition |
 
-A **within-subjects design**, where the same people experience every condition, detects differences with far fewer participants. For seminar and graduation projects, start from a within-subjects design. To avoid order effects such as practice or fatigue, **vary the order of conditions across participants (counterbalancing)**.
+![Within-subjects (same person, all conditions) and between-subjects (different people per condition)](/images/stats/within-between.webp)
+
+A **within-subjects design**, where the same people experience every condition, detects differences with far fewer participants. For example, comparing three vibration strengths with 20 people's data per condition needs **20 participants** in a within-subjects design but **60** in a between-subjects design. For seminar and graduation projects, start from a within-subjects design. To avoid order effects such as practice or fatigue, **vary the order of conditions across participants (counterbalancing)**.
 
 ::: tip A tool for sample size
 The free software [G*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower) computes the required sample size from effect size, significance level and power.
