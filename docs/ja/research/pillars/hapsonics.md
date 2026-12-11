@@ -66,7 +66,7 @@ Hapsonics は，触覚を意味する「haptic」と音を意味する「sonic�
 
 ## 他の柱とのつながり
 
-- **Crossmodal/Multimodal Affectivity**：Hapsonics はこの柱の中で，聴覚と触覚の関係に特化した派生テーマです．多感覚統合やクロスモーダル対応の知見はそのまま土台になります．
+- **Crossmodal/Multimodal Affectivity**：Hapsonics はこの柱の中で，聴覚と触覚の関係に特化した派生テーマです．多感覚統合や感覚間協応の知見はそのまま土台になります．
 - **Enactive Affectivity**：触覚は，自分から触れて動かすことで成り立つ能動的な感覚です．触ると音が鳴り，音が触感を変えるという循環は，行為が体験を生むという Enactive の考え方と重なります．
 - **Digital Kineticism**：振動は小さく速い「動き」です．物体の揺れが音になり，音が物体を揺らすとき，二つの柱は一続きになります．
 
