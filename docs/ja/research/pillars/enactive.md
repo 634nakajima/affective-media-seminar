@@ -89,9 +89,9 @@ HCIの分野では，ドゥーリッシュが，人がコンピュータと関�
 - Dourish, P. (2001). *Where the action is: The foundations of embodied interaction*. MIT Press.
 - Gibson, J. J. (1979). *The ecological approach to visual perception*. Houghton Mifflin.
 - Höök, K. (2018). *Designing with the body: Somaesthetic interaction design*. MIT Press.
-- Karlesky, M., & Isbister, K. (2014). Designing for the physical margins of digital workspaces: Fidget widgets in support of productivity and creativity. In *Proceedings of the 8th International Conference on Tangible, Embedded and Embodied Interaction (TEI '14)*. ACM.
+- Karlesky, M., & Isbister, K. (2014). Fidget widgets: Designing for the physical margins of digital workspaces. In *Proceedings of the 8th International Conference on Tangible, Embedded and Embodied Interaction (TEI '14)* (pp. 301–304). ACM. https://doi.org/10.1145/2540930.2559982
 - Kwastek, K. (2013). *Aesthetics of interaction in digital art*. MIT Press.
-- Marty-Dugas, J., & Smilek, D. (2019). Deep, effortless concentration: Re-examining the flow concept and exploring relations with inattention, absorption, and personality. *Psychological Research, 83*, 1760–1777. https://doi.org/10.1007/s00426-018-1031-6
+- Marty-Dugas, J., & Smilek, D. (2019). Deep, effortless concentration: Re-examining the flow concept and exploring relations with inattention, absorption, and personality. *Psychological Research, 83*(8), 1760–1777. https://doi.org/10.1007/s00426-018-1031-6
 - Noë, A. (2004). *Action in perception*. MIT Press.
 - Noë, A. (2015). *Strange tools: Art and human nature*. Hill and Wang.
 - O'Regan, J. K., & Noë, A. (2001). A sensorimotor account of vision and visual consciousness. *Behavioral and Brain Sciences, 24*(5), 939–973. https://doi.org/10.1017/s0140525x01000115
