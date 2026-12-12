@@ -2,13 +2,13 @@
 
 > Exploring and practicing the significance of touch in sonic expression (a derivative theme of "Crossmodal Affectivity").
 
-## What this pillar asks
+## What this theme asks
 
 Hapsonics combines "haptic," relating to touch, with "sonic," relating to sound.
 
 Sound is vibration of air and objects. Standing in front of a large loudspeaker, you feel the bass in your chest and stomach. Strike a drum and the vibration comes back into your hand; play a guitar and the trembling of the strings reaches your fingers. Sound is something we hear with our ears and, at the same time, **something we touch with our bodies**.
 
-This pillar asks what role touch plays in sonic expression, and how consciously designing touch can deepen or transform the experience of sound. It covers both directions: sound accompanied by touch and touch accompanied by sound.
+This theme asks what role touch plays in sonic expression, and how consciously designing touch can deepen or transform the experience of sound. It covers both directions: sound accompanied by touch and touch accompanied by sound.
 
 ## Foundational ideas
 
@@ -64,11 +64,26 @@ We often describe sounds with tactile words: a "rough" sound, a "smooth" voice, 
 - **NIME and electronic instruments**: instruments with haptic feedback, composing for touch
 - **Haptics and VR**: recording, transmitting, and reproducing touch
 
-## Links to the other pillars
+## Related videos
 
-- **Crossmodal/Multimodal Affectivity**: Hapsonics is a derivative theme of this pillar specialized in the relation between hearing and touch. Findings on multisensory integration and crossmodal correspondences are its direct foundation.
+These are the examples introduced in the lecture videos. Follow the links to watch the videos or read about them.
+
+### Research examples
+
+- [**A vest for "hearing" with the body**](https://www.ted.com/talks/david_eagleman_can_we_create_new_senses_for_humans) (TED, David Eagleman): Sound is converted into vibration patterns on the torso, helping deaf people understand speech (Novich & Eagleman, 2015).
+- [**Listening with the whole body**](https://www.ted.com/talks/evelyn_glennie_shows_how_to_listen) (TED, Evelyn Glennie): A deaf percussionist talks about and demonstrates listening with the whole body.
+- [**TECHTILE toolkit**](https://www.kmd.keio.ac.jp/realprojects/techtile-toolkit/) (Keio University KMD Embodied Media): A tool that records touch with a microphone and plays it back through a vibrator (Minamizawa et al., 2012).
+
+### Art and entertainment
+
+- [**Synesthesia Suit**](https://www.rezinfinite.com/synesthesia-suit/) (Rez Infinite (Enhance, Keio University KMD, et al.)): A suit whose full-body vibrators pulse in time with the game's music and visuals.
+- [**Ontenna**](https://www.fujitsu.com/global/about/corporate/history/products/solution/ontenna.html) (Fujitsu): A device worn in the hair that conveys sound through vibration and light, also used at concerts and sports events.
+
+## Links to the other themes
+
+- **Crossmodal/Multimodal Affectivity**: Hapsonics is a derivative of this theme, specialized in the relation between hearing and touch. Findings on multisensory integration and crossmodal correspondences are its direct foundation.
 - **Enactive Affectivity**: touch is an active sense that works through reaching out and moving. A loop in which touching produces sound and sound changes touch overlaps with the enactive idea that action produces experience.
-- **Digital Kineticism**: vibration is small, fast "movement." When an object's swaying becomes sound and sound makes an object sway, the two pillars become continuous.
+- **Digital Kineticism**: vibration is small, fast "movement." When an object's swaying becomes sound and sound makes an object sway, the two themes become continuous.
 
 ## Questions for discussion
 
@@ -85,7 +100,7 @@ We often describe sounds with tactile words: a "rough" sound, a "smooth" voice, 
 - Jousmäki, V., & Hari, R. (1998). Parchment-skin illusion: Sound-biased touch. *Current Biology, 8*(6), R190. https://doi.org/10.1016/s0960-9822(98)70120-4
 - Karam, M., Russo, F. A., & Fels, D. I. (2009). Designing the model human cochlea: An ambient crossmodal audio-tactile display. *IEEE Transactions on Haptics, 2*(3), 160–169. https://doi.org/10.1109/TOH.2009.32
 - Merchel, S., & Altinsoy, M. E. (2014). The influence of vibrations on musical experience. *Journal of the Audio Engineering Society, 62*(4), 220–234. https://doi.org/10.17743/jaes.2014.0016
-- Minamizawa, K., Kakehi, Y., Nakatani, M., Mihara, S., & Tachi, S. (2012). TECHTILE toolkit: A prototyping tool for design and education of haptic media. In *Proceedings of the Virtual Reality International Conference (VRIC '12)*. ACM. https://doi.org/10.1145/2331714.2331745
+- Minamizawa, K., Kakehi, Y., Nakatani, M., Mihara, S., & Tachi, S. (2012). TECHTILE toolkit: A prototyping tool for design and education of haptic media. In *Proceedings of the Virtual Reality International Conference (VRIC '12)* (pp. 1–2). ACM. https://doi.org/10.1145/2331714.2331745
 - Nanayakkara, S., Taylor, E., Wyse, L., & Ong, S. H. (2009). An enhanced musical experience for the deaf: Design and evaluation of a music display and a haptic chair. In *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '09)* (pp. 337–346). ACM. https://doi.org/10.1145/1518701.1518756
 - Novich, S. D., & Eagleman, D. M. (2015). Using space and time to encode vibrotactile information: Toward an estimate of the skin's achievable throughput. *Experimental Brain Research, 233*(10), 2777–2788. https://doi.org/10.1007/s00221-015-4346-1
 - Papetti, S., & Saitis, C. (Eds.). (2018). *Musical haptics*. Springer. https://doi.org/10.1007/978-3-319-58316-7

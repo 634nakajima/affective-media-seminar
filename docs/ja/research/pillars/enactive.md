@@ -2,11 +2,11 @@
 
 > 体験者による行為（装置との相互作用）を通じて，感覚的面白さや内省的（"考えさせられる"）面白さが探索・創発される場の構築／分析．
 
-## この柱が問うこと
+## このテーマが問うこと
 
 コップの重さは持ち上げてみるまでわかりません．布の手触りは指を動かしてはじめて感じられます．このように，私たちは**自分で動くことによって世界を知覚しています**．この考え方を出発点にしているのが「エナクティブ（enactive）」という言葉です．
 
-この柱は，その考え方を「感性」にまで広げます．面白い，心地よい，考えさせられるといった感性的な体験も，体験者がただ受け取るものではなく，**体験者が作品に働きかけ，その応答を確かめる行為の中で生まれる**のではないか．そう考えたとき，作品はどのように設計され，体験はどのように分析できるのかを問います．
+このテーマは，その考え方を「感性」にまで広げます．面白い，心地よい，考えさせられるといった感性的な体験も，体験者がただ受け取るものではなく，**体験者が作品に働きかけ，その応答を確かめる行為の中で生まれる**のではないか．そう考えたとき，作品はどのように設計され，体験はどのように分析できるのかを問います．
 
 ## 土台となる考え方
 
@@ -34,7 +34,7 @@
 
 ### 4. 情動のエナクティブ理論：感情も身体の行為の中にある
 
-この柱の「Affectivity」に最も直接関わるのが，哲学者コロンベッティの研究です．コロンベッティとトンプソンは，感情を「頭で状況を評価する働き」と「身体の反応」に分けて考える従来の見方を批判し，**評価することと感じることは，どちらも身体化されたひとつながりのプロセスだ**と論じました（Colombetti & Thompson, 2008）．
+このテーマの「Affectivity」に最も直接関わるのが，哲学者コロンベッティの研究です．コロンベッティとトンプソンは，感情を「頭で状況を評価する働き」と「身体の反応」に分けて考える従来の見方を批判し，**評価することと感じることは，どちらも身体化されたひとつながりのプロセスだ**と論じました（Colombetti & Thompson, 2008）．
 
 コロンベッティは著書『感じる身体（The Feeling Body）』で，この考えを情動科学の知見と結びつけて発展させました（Colombetti, 2014）．彼女によれば，生き物が環境の中で意味を生み出すこと自体に，すでに「何かが自分にとって良い・悪い」という原初的な情動性（primordial affectivity）が含まれています．つまり，**感性的な体験は行為や知覚に後から付け加わるものではなく，最初から行為と一体になっている**という見方です．
 
@@ -58,7 +58,7 @@ HCIの分野では，ドゥーリッシュが，人がコンピュータと関�
 
 なぜ人は目的のない探索をするのか，という問いについては，心理学者バーラインの研究が古典になっています．バーラインは，新しさや複雑さ，意外さといった刺激の性質が，人の好奇心や快・不快にどう影響するかを論じました（Berlyne, 1971）．
 
-また，対象に注意が深く引き込まれる体験は「没入（absorption）」として研究されてきました（Tellegen & Atkinson, 1974）．近年は，没入とフロー（物事に夢中になっている状態）の関係を問い直す研究もあります（Marty-Dugas & Smilek, 2019）．道具的な目的をもたない手遊びや探索の中で起こる没入は，この柱の重要な研究対象です．
+また，対象に注意が深く引き込まれる体験は「没入（absorption）」として研究されてきました（Tellegen & Atkinson, 1974）．近年は，没入とフロー（物事に夢中になっている状態）の関係を問い直す研究もあります（Marty-Dugas & Smilek, 2019）．道具的な目的をもたない手遊びや探索の中で起こる没入は，このテーマの重要な研究対象です．
 
 ## 研究・作品の流れ
 
@@ -67,10 +67,26 @@ HCIの分野では，ドゥーリッシュが，人がコンピュータと関�
 - **HCI**：身体化インタラクション，タンジブルインタフェース，ソマデザイン（身体感覚を出発点にしたデザイン，Höök, 2018）
 - **メディアアート**：インタラクティブアート，デバイスアート，触れて遊ぶ作品
 
-## 他の柱とのつながり
+## 関連動画
 
-- **Crossmodal/Multimodal Affectivity**：自分で触れたり動かしたりするとき，複数の感覚が同時に変化します．行為と結びついた多感覚の変化が，体験の面白さをどう生むかは二つの柱の交差点です．
-- **Digital Kineticism**：体験者の行為（動き）と作品の動きが出会う場面では，二つの柱は表裏一体になります．Enactive は体験者の側から，Digital Kineticism は作品やモノの側からその場面を捉えます．
+講義動画で紹介した事例です．リンク先で動画や解説を見ることができます．
+
+### 研究の事例
+
+- [**ラバーハンド錯覚**](https://www.jove.com/v/10291/studying-proprioception-using-the-rubber-hand-illusion)（JoVE（Johns Hopkins University））：目の前のゴムの手と自分の手を同時になでると，ゴムの手が自分の手のように感じられる．
+- [**舌で「見る」感覚代行装置**](https://www.youtube.com/watch?v=eIAZUQGIItg)（AP通信（YouTube））：カメラの映像を舌への電気刺激に変える．自分で動かしながら使うことで「見える」ようになる．
+- [**Fidget Widgets**](https://vimeo.com/53201483)（Karlesky & Isbister（Vimeo））：人がつい手でいじる行為を調べ，そのためのデバイスを試作した研究（Karlesky & Isbister, 2014）．
+
+### アート・エンタテインメント
+
+- [**Rain Room**](https://lacma.org/art/exhibition/rain-room)（Random International（LACMA））：降りしきる雨の中を歩くと，人のいる場所だけ雨が止まる．
+- [**Pulse Room**](https://lozano-hemmer.com/pulse_room.php)（Rafael Lozano-Hemmer）：センサを握ると，自分の心拍のリズムで電球が点滅する．
+- [**Graffiti Nature**](https://www.teamlab.art/w/graffitinature/)（teamLab）：自分で描いた生き物が床や壁を動き回り，踏むと反応する．
+
+## 他のテーマとのつながり
+
+- **Crossmodal/Multimodal Affectivity**：自分で触れたり動かしたりするとき，複数の感覚が同時に変化します．行為と結びついた多感覚の変化が，体験の面白さをどう生むかは二つのテーマの交差点です．
+- **Digital Kineticism**：体験者の行為（動き）と作品の動きが出会う場面では，二つのテーマは表裏一体になります．Enactive は体験者の側から，Digital Kineticism は作品やモノの側からその場面を捉えます．
 - **Hapsonics**：触ることで音が生まれ，音が触感を変えるような作品では，行為・触覚・聴覚の循環が生まれます．
 
 ## 議論のための問い
@@ -89,9 +105,9 @@ HCIの分野では，ドゥーリッシュが，人がコンピュータと関�
 - Dourish, P. (2001). *Where the action is: The foundations of embodied interaction*. MIT Press.
 - Gibson, J. J. (1979). *The ecological approach to visual perception*. Houghton Mifflin.
 - Höök, K. (2018). *Designing with the body: Somaesthetic interaction design*. MIT Press.
-- Karlesky, M., & Isbister, K. (2014). Designing for the physical margins of digital workspaces: Fidget widgets in support of productivity and creativity. In *Proceedings of the 8th International Conference on Tangible, Embedded and Embodied Interaction (TEI '14)*. ACM.
+- Karlesky, M., & Isbister, K. (2014). Fidget widgets: Designing for the physical margins of digital workspaces. In *Proceedings of the 8th International Conference on Tangible, Embedded and Embodied Interaction (TEI '14)* (pp. 301–304). ACM. https://doi.org/10.1145/2540930.2559982
 - Kwastek, K. (2013). *Aesthetics of interaction in digital art*. MIT Press.
-- Marty-Dugas, J., & Smilek, D. (2019). Deep, effortless concentration: Re-examining the flow concept and exploring relations with inattention, absorption, and personality. *Psychological Research, 83*, 1760–1777. https://doi.org/10.1007/s00426-018-1031-6
+- Marty-Dugas, J., & Smilek, D. (2019). Deep, effortless concentration: Re-examining the flow concept and exploring relations with inattention, absorption, and personality. *Psychological Research, 83*(8), 1760–1777. https://doi.org/10.1007/s00426-018-1031-6
 - Noë, A. (2004). *Action in perception*. MIT Press.
 - Noë, A. (2015). *Strange tools: Art and human nature*. Hill and Wang.
 - O'Regan, J. K., & Noë, A. (2001). A sensorimotor account of vision and visual consciousness. *Behavioral and Brain Sciences, 24*(5), 939–973. https://doi.org/10.1017/s0140525x01000115

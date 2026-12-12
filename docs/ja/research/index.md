@@ -5,7 +5,7 @@
 この研究室で扱うテーマは，人間の感覚や感性に関わる幅広い領域にまたがっています．以下に主なキーワードとその意味を紹介します．
 
 ::: tip さらに深く知りたい人へ
-研究室の4つの柱（Crossmodal/Multimodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics）の学術的な土台は [4つの柱の学術的土台](./pillars/) にまとめています．
+研究室の4つの研究テーマ（Crossmodal/Multimodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics）の学術的な土台は [4つの研究テーマの学術的土台](./pillars/) にまとめています．
 :::
 
 ### 五感と感覚間の相互作用

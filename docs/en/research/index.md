@@ -5,7 +5,7 @@
 The themes covered in this lab span a wide range of areas related to human senses and sensibility. Below are the main keywords and their meanings.
 
 ::: tip Want to go deeper?
-The academic foundations of the lab's four pillars (Crossmodal/Multimodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics) are summarized in [Foundations of the Four Pillars](./pillars/).
+The academic foundations of the lab's four research themes (Crossmodal/Multimodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics) are summarized in [Foundations of the Four Research Themes](./pillars/).
 :::
 
 ### The Five Senses and Cross-Sensory Interaction

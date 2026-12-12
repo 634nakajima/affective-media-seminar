@@ -30,7 +30,7 @@ export default defineConfig({
               ]
             },
             {
-              text: '4つの柱の学術的土台',
+              text: '4つの研究テーマの学術的土台',
               collapsed: false,
               items: [
                 { text: '概要', link: '/ja/research/pillars/' },
@@ -103,7 +103,7 @@ export default defineConfig({
               ]
             },
             {
-              text: 'Foundations of the Four Pillars',
+              text: 'Foundations of the Four Research Themes',
               collapsed: false,
               items: [
                 { text: 'Overview', link: '/en/research/pillars/' },

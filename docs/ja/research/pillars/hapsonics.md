@@ -2,13 +2,13 @@
 
 > 音響表現における触感の意義の探究と実践．（"Crossmodal Affectivity"の派生テーマ）
 
-## この柱が問うこと
+## このテーマが問うこと
 
 Hapsonics は，触覚を意味する「haptic」と音を意味する「sonic」を組み合わせた言葉です．
 
 音の正体は空気や物体の振動です．大きなスピーカーの前に立つと，低音が胸やお腹に響くのを感じます．太鼓を叩けば手に振動が返ってきますし，ギターを弾けば弦の震えが指に伝わります．つまり音は，耳で聴くものであると同時に，**体で触れるもの**でもあります．
 
-この柱は，音響表現の中で「触感」がどんな役割を果たしているのか，そして触感を意識的にデザインすることで，音の体験をどう深めたり変えたりできるかを問います．「触覚を伴う音」と「音を伴う触覚」の両方向を含む領域です．
+このテーマは，音響表現の中で「触感」がどんな役割を果たしているのか，そして触感を意識的にデザインすることで，音の体験をどう深めたり変えたりできるかを問います．「触覚を伴う音」と「音を伴う触覚」の両方向を含む領域です．
 
 ## 土台となる考え方
 
@@ -64,11 +64,26 @@ Hapsonics は，触覚を意味する「haptic」と音を意味する「sonic�
 - **NIME・電子楽器**：触覚フィードバックをもつ楽器，触覚のための作曲
 - **ハプティクス・VR**：触感の記録・伝送・再生
 
-## 他の柱とのつながり
+## 関連動画
 
-- **Crossmodal/Multimodal Affectivity**：Hapsonics はこの柱の中で，聴覚と触覚の関係に特化した派生テーマです．多感覚統合や感覚間協応の知見はそのまま土台になります．
+講義動画で紹介した事例です．リンク先で動画や解説を見ることができます．
+
+### 研究の事例
+
+- [**体で音を「聴く」ベスト**](https://www.ted.com/talks/david_eagleman_can_we_create_new_senses_for_humans)（TED，David Eagleman）：音を胴体への振動パターンに変え，聴覚障害のある人が言葉を理解できるようにする試み（Novich & Eagleman, 2015）．
+- [**体全体で聴く**](https://www.ted.com/talks/evelyn_glennie_shows_how_to_listen)（TED，Evelyn Glennie）：聴覚障害のある打楽器奏者が，体全体で音を聴くことについて語り，演奏する．
+- [**TECHTILE toolkit**](https://www.kmd.keio.ac.jp/realprojects/techtile-toolkit/)（慶應義塾大学 KMD Embodied Media）：マイクで触感を録音し，振動子で再生する道具（Minamizawa et al., 2012）．
+
+### アート・エンタテインメント
+
+- [**Synesthesia Suit**](https://www.rezinfinite.com/synesthesia-suit/)（Rez Infinite（Enhance，慶應義塾大学 KMD ほか））：ゲームの音楽と映像に合わせて，全身に配置した振動子が震えるスーツ．
+- [**Ontenna**](https://www.fujitsu.com/global/about/corporate/history/products/solution/ontenna.html)（富士通）：髪などにつけ，音を振動と光で伝える装置．コンサートやスポーツ観戦でも使われている．
+
+## 他のテーマとのつながり
+
+- **Crossmodal/Multimodal Affectivity**：Hapsonics はこのテーマの中で，聴覚と触覚の関係に特化した派生テーマです．多感覚統合や感覚間協応の知見はそのまま土台になります．
 - **Enactive Affectivity**：触覚は，自分から触れて動かすことで成り立つ能動的な感覚です．触ると音が鳴り，音が触感を変えるという循環は，行為が体験を生むという Enactive の考え方と重なります．
-- **Digital Kineticism**：振動は小さく速い「動き」です．物体の揺れが音になり，音が物体を揺らすとき，二つの柱は一続きになります．
+- **Digital Kineticism**：振動は小さく速い「動き」です．物体の揺れが音になり，音が物体を揺らすとき，二つのテーマは一続きになります．
 
 ## 議論のための問い
 
@@ -85,7 +100,7 @@ Hapsonics は，触覚を意味する「haptic」と音を意味する「sonic�
 - Jousmäki, V., & Hari, R. (1998). Parchment-skin illusion: Sound-biased touch. *Current Biology, 8*(6), R190. https://doi.org/10.1016/s0960-9822(98)70120-4
 - Karam, M., Russo, F. A., & Fels, D. I. (2009). Designing the model human cochlea: An ambient crossmodal audio-tactile display. *IEEE Transactions on Haptics, 2*(3), 160–169. https://doi.org/10.1109/TOH.2009.32
 - Merchel, S., & Altinsoy, M. E. (2014). The influence of vibrations on musical experience. *Journal of the Audio Engineering Society, 62*(4), 220–234. https://doi.org/10.17743/jaes.2014.0016
-- Minamizawa, K., Kakehi, Y., Nakatani, M., Mihara, S., & Tachi, S. (2012). TECHTILE toolkit: A prototyping tool for design and education of haptic media. In *Proceedings of the Virtual Reality International Conference (VRIC '12)*. ACM. https://doi.org/10.1145/2331714.2331745
+- Minamizawa, K., Kakehi, Y., Nakatani, M., Mihara, S., & Tachi, S. (2012). TECHTILE toolkit: A prototyping tool for design and education of haptic media. In *Proceedings of the Virtual Reality International Conference (VRIC '12)* (pp. 1–2). ACM. https://doi.org/10.1145/2331714.2331745
 - Nanayakkara, S., Taylor, E., Wyse, L., & Ong, S. H. (2009). An enhanced musical experience for the deaf: Design and evaluation of a music display and a haptic chair. In *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '09)* (pp. 337–346). ACM. https://doi.org/10.1145/1518701.1518756
 - Novich, S. D., & Eagleman, D. M. (2015). Using space and time to encode vibrotactile information: Toward an estimate of the skin's achievable throughput. *Experimental Brain Research, 233*(10), 2777–2788. https://doi.org/10.1007/s00221-015-4346-1
 - Papetti, S., & Saitis, C. (Eds.). (2018). *Musical haptics*. Springer. https://doi.org/10.1007/978-3-319-58316-7
