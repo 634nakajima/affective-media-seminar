@@ -2,11 +2,11 @@
 
 > Building settings in which materialized information, informatized matter, and experiencers interact through "movement" as a medium and co-constitute the setting.
 
-## What this pillar asks
+## What this theme asks
 
 Information on a screen usually reaches us as points of light. What if information appeared instead as **things that physically move**? And what if objects we usually overlook as mere matter came to be **treated as information** through sensors and networks?
 
-This pillar considers situations in which three parties exchange "movement" as a common language and build a setting together.
+This theme considers situations in which three parties exchange "movement" as a common language and build a setting together.
 
 - **Materialized information**: data or signals that appear as physical motion through motors or deforming materials
 - **Informatized matter**: materials, objects, or natural phenomena that become information through sensing
@@ -62,11 +62,27 @@ The anthropologist Tim Ingold argued that rather than talking about "materiality
 - **Robotics**: expression through the movement of non-humanoid robots
 - **Design**: material-driven design
 
-## Links to the other pillars
+## Related videos
+
+These are the examples introduced in the lecture videos. Follow the links to watch the videos or read about them.
+
+### Research examples
+
+- [**Animacy and causality demos**](https://perception.yale.edu/Brian/demos/Causality-Basics.html) (Yale Perception & Cognition Lab): The motion of simple shapes alone makes us see collisions and chasing.
+- [**Wolfpack effect**](https://perception.yale.edu/Brian/demos/Animacy-Wolfpack.html) (Yale Perception & Cognition Lab): The orientation of shapes alone makes viewers feel targeted, and even changes their behavior.
+- [**inFORM**](https://tangible.media.mit.edu/project/inform) (MIT Media Lab Tangible Media Group): A shape display whose pins move up and down, even reproducing a remote person's hand movements (Follmer et al., 2013).
+
+### Art and entertainment
+
+- [**Kinetic Rain**](https://vimeo.com/45188800) (ART+COM (Vimeo)): A sculpture at Singapore's Changi Airport in which 1,216 metal droplets move like waves.
+- [**Wooden Mirror**](https://vimeo.com/7820888) (Daniel Rozin (Vimeo)): A mechanical mirror whose wooden tiles tilt to reflect the person standing in front of it.
+- [**Strandbeest**](https://www.ted.com/talks/theo_jansen_my_creations_a_new_form_of_life) (TED, Theo Jansen): Lifelike kinetic sculptures that walk along the beach powered only by wind.
+
+## Links to the other themes
 
 - **Enactive Affectivity**: a work's movement invites the experiencer's actions, and the experiencer's actions change the work's movement. Digital Kineticism views this loop from the side of things; Enactive from the side of people.
 - **Crossmodal/Multimodal Affectivity**: movement is felt not only by sight but as sound, vibration, or air flow. Which senses present a movement, and in what combination, is a question of crossmodal design.
-- **Hapsonics**: vibration is a "movement" that can become both sound and touch. The motion of a loudspeaker cone or the sound made by a swaying object lies where the two pillars overlap.
+- **Hapsonics**: vibration is a "movement" that can become both sound and touch. The motion of a loudspeaker cone or the sound made by a swaying object lies where the two themes overlap.
 
 ## Questions for discussion
 

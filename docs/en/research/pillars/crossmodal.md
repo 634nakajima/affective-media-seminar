@@ -2,11 +2,11 @@
 
 > Extending and transforming affective experience through multisensory integration and interaction between the senses.
 
-## What this pillar asks
+## What this theme asks
 
 Our experiences always involve several senses. Watching a film engages vision and hearing; eating engages taste, smell, touch, vision, and hearing at once. These senses do not work in isolation: information in one sense changes how we perceive another.
 
-This pillar asks **whether such relations between the senses can be used to extend or transform affective experiences** such as impressions, preferences, and comfort. Its distinctive move is to connect perceptual psychology's question of "how do we perceive?" with the media and art question of "how can we make people feel?"
+This theme asks **whether such relations between the senses can be used to extend or transform affective experiences** such as impressions, preferences, and comfort. Its distinctive move is to connect perceptual psychology's question of "how do we perceive?" with the media and art question of "how can we make people feel?"
 
 "Multimodal" and "crossmodal" are related but emphasize different things.
 
@@ -48,7 +48,7 @@ Unlike synesthesia, which occurs automatically in only a small number of people,
 
 ### 4. Emotion as a bridge between senses
 
-Particularly relevant to the "Affectivity" in this pillar's name is **emotional mediation**. Palmer and colleagues asked people in the United States and Mexico to choose colors that went with pieces of music. Faster music in a major key was matched with lighter, more saturated, yellower colors, and slower music in a minor key with darker, less saturated, bluer colors. Because the emotional character of the music closely matched that of the chosen colors, they argued that **music–color associations are mediated by emotion** (Palmer et al., 2013).
+Particularly relevant to the "Affectivity" in this theme's name is **emotional mediation**. Palmer and colleagues asked people in the United States and Mexico to choose colors that went with pieces of music. Faster music in a major key was matched with lighter, more saturated, yellower colors, and slower music in a minor key with darker, less saturated, bluer colors. Because the emotional character of the music closely matched that of the chosen colors, they argued that **music–color associations are mediated by emotion** (Palmer et al., 2013).
 
 Emotion does not explain every correspondence, however. Reviewing crossmodal correspondences involving music, Spence (2020a) points out that emotional mediation is a strong explanation in some cases and a weaker one in others.
 
@@ -76,11 +76,26 @@ Spence and Di Stefano review historical attempts to "augment" artworks such as p
 - **VR and HCI**: pseudo-haptics, multisensory displays, olfactory and gustatory displays
 - **Media art**: audiovisual works, visual music, multisensory installations
 
-## Links to the other pillars
+## Related videos
 
-- **Hapsonics**: a derivative of this pillar focused on the combination of hearing and touch.
-- **Enactive Affectivity**: crossmodal perception happens when we actively touch and move, not only when we passively receive. How action-linked combinations of senses change experience is where the two pillars meet.
-- **Digital Kineticism**: movement is perceived not only by sight but also as sound, vibration, or air flow. When movement is presented across several senses, this pillar's findings guide the design.
+These are the examples introduced in the lecture videos. Follow the links to watch the videos or read about them.
+
+### Research examples
+
+- [**McGurk effect**](https://illusionsindex.org/i/mcgurk-effect) (BBC Two "Horizon" (via Illusions Index)): Seeing mouth movements makes the same speech sound like a different syllable. A classic case of vision changing hearing.
+- [**Sound-induced flash illusion**](https://shamslab.psych.ucla.edu/demos) (Shams Lab (UCLA) demo): A single flash looks like two when two beeps are played (Shams et al., 2000).
+- [**Meta Cookie**](https://www.cyber.t.u-tokyo.ac.jp/en/projects/cross_multimodal_interface/meta_cookie) (Narumi Lab, The University of Tokyo): Changing appearance and smell makes the same cookie taste different (Narumi et al., 2011).
+
+### Art and entertainment
+
+- [**test pattern**](https://vimeo.com/73812494) (Ryoji Ikeda (Vimeo)): An audiovisual work in which sound and black-and-white image patterns are tightly synchronized.
+- [**Ultraviolet**](https://www.vice.com/en/article/3dpgpk/ultraviolet-is-a-restaurant-that-feeds-all-five-senses) (Paul Pairet (VICE article)): A multisensory restaurant in Shanghai that changes projection, sound, scent, and lighting for each course.
+
+## Links to the other themes
+
+- **Hapsonics**: a derivative of this theme focused on the combination of hearing and touch.
+- **Enactive Affectivity**: crossmodal perception happens when we actively touch and move, not only when we passively receive. How action-linked combinations of senses change experience is where the two themes meet.
+- **Digital Kineticism**: movement is perceived not only by sight but also as sound, vibration, or air flow. When movement is presented across several senses, this theme's findings guide the design.
 
 ## Questions for discussion
 

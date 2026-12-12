@@ -2,13 +2,13 @@
 
 > Exploring and practicing the significance of touch in sonic expression (a derivative theme of "Crossmodal Affectivity").
 
-## What this pillar asks
+## What this theme asks
 
 Hapsonics combines "haptic," relating to touch, with "sonic," relating to sound.
 
 Sound is vibration of air and objects. Standing in front of a large loudspeaker, you feel the bass in your chest and stomach. Strike a drum and the vibration comes back into your hand; play a guitar and the trembling of the strings reaches your fingers. Sound is something we hear with our ears and, at the same time, **something we touch with our bodies**.
 
-This pillar asks what role touch plays in sonic expression, and how consciously designing touch can deepen or transform the experience of sound. It covers both directions: sound accompanied by touch and touch accompanied by sound.
+This theme asks what role touch plays in sonic expression, and how consciously designing touch can deepen or transform the experience of sound. It covers both directions: sound accompanied by touch and touch accompanied by sound.
 
 ## Foundational ideas
 
@@ -64,11 +64,26 @@ We often describe sounds with tactile words: a "rough" sound, a "smooth" voice, 
 - **NIME and electronic instruments**: instruments with haptic feedback, composing for touch
 - **Haptics and VR**: recording, transmitting, and reproducing touch
 
-## Links to the other pillars
+## Related videos
 
-- **Crossmodal/Multimodal Affectivity**: Hapsonics is a derivative theme of this pillar specialized in the relation between hearing and touch. Findings on multisensory integration and crossmodal correspondences are its direct foundation.
+These are the examples introduced in the lecture videos. Follow the links to watch the videos or read about them.
+
+### Research examples
+
+- [**A vest for "hearing" with the body**](https://www.ted.com/talks/david_eagleman_can_we_create_new_senses_for_humans) (TED, David Eagleman): Sound is converted into vibration patterns on the torso, helping deaf people understand speech (Novich & Eagleman, 2015).
+- [**Listening with the whole body**](https://www.ted.com/talks/evelyn_glennie_shows_how_to_listen) (TED, Evelyn Glennie): A deaf percussionist talks about and demonstrates listening with the whole body.
+- [**TECHTILE toolkit**](https://www.kmd.keio.ac.jp/realprojects/techtile-toolkit/) (Keio University KMD Embodied Media): A tool that records touch with a microphone and plays it back through a vibrator (Minamizawa et al., 2012).
+
+### Art and entertainment
+
+- [**Synesthesia Suit**](https://www.rezinfinite.com/synesthesia-suit/) (Rez Infinite (Enhance, Keio University KMD, et al.)): A suit whose full-body vibrators pulse in time with the game's music and visuals.
+- [**Ontenna**](https://www.fujitsu.com/global/about/corporate/history/products/solution/ontenna.html) (Fujitsu): A device worn in the hair that conveys sound through vibration and light, also used at concerts and sports events.
+
+## Links to the other themes
+
+- **Crossmodal/Multimodal Affectivity**: Hapsonics is a derivative of this theme, specialized in the relation between hearing and touch. Findings on multisensory integration and crossmodal correspondences are its direct foundation.
 - **Enactive Affectivity**: touch is an active sense that works through reaching out and moving. A loop in which touching produces sound and sound changes touch overlaps with the enactive idea that action produces experience.
-- **Digital Kineticism**: vibration is small, fast "movement." When an object's swaying becomes sound and sound makes an object sway, the two pillars become continuous.
+- **Digital Kineticism**: vibration is small, fast "movement." When an object's swaying becomes sound and sound makes an object sway, the two themes become continuous.
 
 ## Questions for discussion
 
