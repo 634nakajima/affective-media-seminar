@@ -5,7 +5,7 @@
 The themes covered in this lab span a wide range of areas related to human senses and sensibility. Below are the main keywords and their meanings.
 
 ::: tip Want to go deeper?
-The academic foundations of the lab's four research themes (Crossmodal/Multimodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics) are summarized in [Foundations of the Four Research Themes](./pillars/).
+The academic foundations of the lab's four research themes (Multimodal/Crossmodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics) are summarized in [Foundations of the Four Research Themes](./pillars/).
 :::
 
 ### The Five Senses and Cross-Sensory Interaction
@@ -61,7 +61,7 @@ Crossmodal effects are actually present everywhere in daily life:
 | **BrainPort** | Assistive Tech | A device that converts camera images into electrical stimulation patterns on the tongue, enabling visually impaired people to "see with their tongue" |
 | **VEST** | Assistive Tech | A vest-type device that converts sound into vibration patterns, enabling hearing-impaired people to "feel sound with their body" |
 
-For the ideas behind crossmodal effects, such as multisensory integration and crossmodal correspondences, see [Crossmodal/Multimodal Affectivity](./pillars/crossmodal).
+For the ideas behind crossmodal effects, such as multisensory integration and crossmodal correspondences, see [Multimodal/Crossmodal Affectivity](./pillars/crossmodal).
 
 ### Affective Information and Impressions
 

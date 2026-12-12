@@ -34,7 +34,7 @@ export default defineConfig({
               collapsed: false,
               items: [
                 { text: '概要', link: '/ja/research/pillars/' },
-                { text: 'Crossmodal/Multimodal Affectivity', link: '/ja/research/pillars/crossmodal' },
+                { text: 'Multimodal/Crossmodal Affectivity', link: '/ja/research/pillars/crossmodal' },
                 { text: 'Enactive Affectivity', link: '/ja/research/pillars/enactive' },
                 { text: 'Digital Kineticism', link: '/ja/research/pillars/kineticism' },
                 { text: 'Hapsonics', link: '/ja/research/pillars/hapsonics' }
@@ -107,7 +107,7 @@ export default defineConfig({
               collapsed: false,
               items: [
                 { text: 'Overview', link: '/en/research/pillars/' },
-                { text: 'Crossmodal/Multimodal Affectivity', link: '/en/research/pillars/crossmodal' },
+                { text: 'Multimodal/Crossmodal Affectivity', link: '/en/research/pillars/crossmodal' },
                 { text: 'Enactive Affectivity', link: '/en/research/pillars/enactive' },
                 { text: 'Digital Kineticism', link: '/en/research/pillars/kineticism' },
                 { text: 'Hapsonics', link: '/en/research/pillars/hapsonics' }

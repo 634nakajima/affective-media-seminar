@@ -4,7 +4,7 @@ The lab's research and creative work are organized around four research themes.
 
 | Research theme | Current working definition |
 |--------|----------------------------|
-| [**Crossmodal/Multimodal Affectivity**](./crossmodal) | Extending and transforming affective experience through multisensory integration and interaction between the senses |
+| [**Multimodal/Crossmodal Affectivity**](./crossmodal) | Extending and transforming affective experience through multisensory integration and interaction between the senses |
 | [**Enactive Affectivity**](./enactive) | Building and analyzing settings in which sensory and reflective interest are explored and emerge through the experiencer's actions |
 | [**Digital Kineticism**](./kineticism) | Materialized information, informatized matter, and experiencers interacting through "movement" and co-constituting a shared setting |
 | [**Hapsonics**](./hapsonics) | Exploring and practicing the significance of touch in sonic expression |
@@ -31,7 +31,7 @@ All four are terms coined in this lab, so what they refer to is still open. This
 The four research themes are less separate topics than different angles on the same problem. What they share is the view that **affective experience arises between the body and the environment (the artwork or device)**.
 
 ```
-          Crossmodal/Multimodal Affectivity
+          Multimodal/Crossmodal Affectivity
           (relations between the senses)
                     │
         Hapsonics ──┤ derivative focused on hearing and touch

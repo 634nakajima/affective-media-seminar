@@ -85,7 +85,7 @@ These are the examples introduced in the lecture videos. Follow the links to wat
 
 ## Links to the other themes
 
-- **Crossmodal/Multimodal Affectivity**: when we touch or move something, several senses change at once. How action-linked multisensory change makes an experience interesting is where the two themes meet.
+- **Multimodal/Crossmodal Affectivity**: when we touch or move something, several senses change at once. How action-linked multisensory change makes an experience interesting is where the two themes meet.
 - **Digital Kineticism**: where the experiencer's actions (movement) meet the work's movement, the two themes become two sides of one coin. Enactive views that moment from the experiencer's side; Digital Kineticism from the side of the work or object.
 - **Hapsonics**: in works where touching makes sound and sound changes how touch feels, a loop of action, touch, and hearing emerges.
 

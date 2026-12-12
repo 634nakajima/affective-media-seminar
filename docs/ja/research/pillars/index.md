@@ -4,7 +4,7 @@
 
 | 研究テーマ | いまの定義（ひとこと） |
 |----|------------------------|
-| [**Crossmodal/Multimodal Affectivity**](./crossmodal) | 多感覚統合／感覚間相互作用による感性体験の拡張・変容 |
+| [**Multimodal/Crossmodal Affectivity**](./crossmodal) | 多感覚統合／感覚間相互作用による感性体験の拡張・変容 |
 | [**Enactive Affectivity**](./enactive) | 体験者の行為を通じて，感覚的な面白さや内省的な面白さが探索・創発される場の構築と分析 |
 | [**Digital Kineticism**](./kineticism) | 実体化された情報，情報化された実体，体験者が「動き」を媒介として相互作用し，共に場を構成すること |
 | [**Hapsonics**](./hapsonics) | 音響表現における触感の意義の探究と実践 |
@@ -33,7 +33,7 @@
 4つの研究テーマは互いに独立しているというより，同じ問題を別の角度から照らしています．共通しているのは「感性的な体験は，身体と環境（作品や装置）のあいだで生まれる」という見方です．
 
 ```
-          Crossmodal/Multimodal Affectivity
+          Multimodal/Crossmodal Affectivity
           （感覚どうしの関係）
                     │
         Hapsonics ──┤ 聴覚と触覚の関係に焦点を当てた派生
