@@ -29,19 +29,20 @@ Translated into practice, aligning the timing of sound and image, aligning where
 
 When vision and touch disagree, which does the brain trust? Ernst and Banks had participants judge the height of an object by sight and touch together and showed that the brain **averages the two senses, weighting each by its reliability (how little it varies)** (Ernst & Banks, 2002). When vision is blurred and less reliable, touch gains weight.
 
-This explains the ventriloquist effect, in which a sound seems to come from where we see a moving mouth. For spatial location, vision is generally more precise, so vision wins. For temporal rhythm, hearing is more precise, so sound can change what we see: when a single flash is accompanied by two beeps, people often see two flashes (Shams et al., 2000).
+This explains the ventriloquist effect. In ventriloquism, the ventriloquist is the one speaking, yet the voice seems to come from the puppet whose mouth is moving. This pull of a sound's location toward what we see is the ventriloquist effect. For spatial location, vision is generally more precise, so vision wins. For temporal rhythm, hearing is more precise, so sound can change what we see: when a single flash is accompanied by two beeps, people often see two flashes (Shams et al., 2000).
 
 ### 3. Crossmodal correspondences: what "goes with" what across senses
 
 High-pitched sounds tend to be linked with bright colors, small objects, and high positions, and low-pitched sounds with dark colors, large objects, and low positions. The bouba-kiki effect belongs to this family. Such widely shared associations between features in different senses are called **crossmodal correspondences** (Spence, 2011).
 
-Spence (2011) groups their origins into three broad types.
+Spence (2011) grouped their origins into three broad types, and Spence (2020b) later added a fourth, affective explanation. The review by Motoki and colleagues (2023) also presents these four types.
 
 | Type | Description | Example |
 |------|-------------|---------|
 | Structural | Shared features of neural processing | Loudness and brightness (both are "intensity") |
 | Statistical | Features that co-occur in nature | Larger objects tend to make lower sounds |
 | Semantic | Features described with the same words | Both pitch and position are "high" |
+| Affective | Features with similar emotional impressions | Bright, fast music and vivid yellow (next section) |
 
 Unlike synesthesia, which occurs automatically in only a small number of people, crossmodal correspondences are shared by most people. That makes them a good basis for artworks meant to reach many experiencers.
 
@@ -49,7 +50,7 @@ Unlike synesthesia, which occurs automatically in only a small number of people,
 
 Particularly relevant to the "Affectivity" in this pillar's name is **emotional mediation**. Palmer and colleagues asked people in the United States and Mexico to choose colors that went with pieces of music. Faster music in a major key was matched with lighter, more saturated, yellower colors, and slower music in a minor key with darker, less saturated, bluer colors. Because the emotional character of the music closely matched that of the chosen colors, they argued that **music–color associations are mediated by emotion** (Palmer et al., 2013).
 
-Emotion does not explain every correspondence, however. Reviewing crossmodal correspondences involving music, Spence (2020) points out that emotional mediation is a strong explanation in some cases and a weaker one in others.
+Emotion does not explain every correspondence, however. Reviewing crossmodal correspondences involving music, Spence (2020a) points out that emotional mediation is a strong explanation in some cases and a weaker one in others.
 
 ### 5. Applications: crossmodal design that changes experience
 
@@ -92,12 +93,14 @@ Spence and Di Stefano review historical attempts to "augment" artworks such as p
 
 - Ernst, M. O., & Banks, M. S. (2002). Humans integrate visual and haptic information in a statistically optimal fashion. *Nature, 415*(6870), 429–433. https://doi.org/10.1038/415429a
 - Lécuyer, A. (2009). Simulating haptic feedback using vision: A survey of research and applications of pseudo-haptic feedback. *Presence: Teleoperators and Virtual Environments, 18*(1), 39–53. https://doi.org/10.1162/pres.18.1.39
+- Motoki, K., Marks, L. E., & Velasco, C. (2023). Reflections on crossmodal correspondences: Current understanding and issues for future research. *Multisensory Research, 37*(1), 1–23. https://doi.org/10.1163/22134808-bja10114
 - Narumi, T., Nishizaka, S., Kajinami, T., Tanikawa, T., & Hirose, M. (2011). Meta Cookie+: An illusion-based gustatory display. In R. Shumaker (Ed.), *Virtual and Mixed Reality: New Trends* (pp. 260–269). Springer. https://doi.org/10.1007/978-3-642-22021-0_29
 - Palmer, S. E., Schloss, K. B., Xu, Z., & Prado-León, L. R. (2013). Music–color associations are mediated by emotion. *Proceedings of the National Academy of Sciences, 110*(22), 8836–8841. https://doi.org/10.1073/pnas.1212562110
 - Shams, L., Kamitani, Y., & Shimojo, S. (2000). What you see is what you hear. *Nature, 408*(6814), 788. https://doi.org/10.1038/35048669
 - Spence, C. (2011). Crossmodal correspondences: A tutorial review. *Attention, Perception, & Psychophysics, 73*(4), 971–995. https://doi.org/10.3758/s13414-010-0073-7
 - Spence, C. (2017). *Gastrophysics: The new science of eating*. Viking.
-- Spence, C. (2020). Assessing the role of emotional mediation in explaining crossmodal correspondences involving musical stimuli. *Multisensory Research, 33*(1), 1–29. https://doi.org/10.1163/22134808-20191469
+- Spence, C. (2020a). Assessing the role of emotional mediation in explaining crossmodal correspondences involving musical stimuli. *Multisensory Research, 33*(1), 1–29. https://doi.org/10.1163/22134808-20191469
+- Spence, C. (2020b). Simple and complex crossmodal correspondences involving audition. *Acoustical Science and Technology, 41*(1), 6–12. https://doi.org/10.1250/ast.41.6
 - Spence, C., & Di Stefano, N. (2025). Augmenting art crossmodally: Possibilities and pitfalls. *Frontiers in Psychology, 16*, 1605110. https://doi.org/10.3389/fpsyg.2025.1605110
 - Stein, B. E., & Meredith, M. A. (1993). *The merging of the senses*. MIT Press.
 - Stein, B. E., & Stanford, T. R. (2008). Multisensory integration: Current issues from the perspective of the single neuron. *Nature Reviews Neuroscience, 9*(4), 255–266. https://doi.org/10.1038/nrn2331
