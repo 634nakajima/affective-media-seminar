@@ -5,7 +5,7 @@
 この研究室で扱うテーマは，人間の感覚や感性に関わる幅広い領域にまたがっています．以下に主なキーワードとその意味を紹介します．
 
 ::: tip さらに深く知りたい人へ
-研究室の4つの研究テーマ（Crossmodal/Multimodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics）の学術的な土台は [4つの研究テーマの学術的土台](./pillars/) にまとめています．
+研究室の4つの研究テーマ（Multimodal/Crossmodal Affectivity, Enactive Affectivity, Digital Kineticism, Hapsonics）の学術的な土台は [4つの研究テーマの学術的土台](./pillars/) にまとめています．
 :::
 
 ### 五感と感覚間の相互作用
@@ -61,7 +61,7 @@
 | **BrainPort** | 福祉 | カメラ映像を舌への電気刺激パターンに変換し，視覚障害者が「舌で見る」ことを可能にするデバイス |
 | **VEST** | 福祉 | 音を振動パターンに変換するベスト型デバイス．聴覚障害者が音を「体で感じる」ことを可能にする |
 
-クロスモーダル効果の背景にある多感覚統合や感覚間協応の考え方は [Crossmodal/Multimodal Affectivity](./pillars/crossmodal) で詳しく解説しています．
+クロスモーダル効果の背景にある多感覚統合や感覚間協応の考え方は [Multimodal/Crossmodal Affectivity](./pillars/crossmodal) で詳しく解説しています．
 
 ### 感性情報と印象
 

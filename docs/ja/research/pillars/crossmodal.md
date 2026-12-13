@@ -1,4 +1,4 @@
-# Crossmodal/Multimodal Affectivity
+# Multimodal/Crossmodal Affectivity
 
 > 多感覚統合／感覚間相互作用による感性体験の拡張・変容．
 

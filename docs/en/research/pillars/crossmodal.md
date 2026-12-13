@@ -1,4 +1,4 @@
-# Crossmodal/Multimodal Affectivity
+# Multimodal/Crossmodal Affectivity
 
 > Extending and transforming affective experience through multisensory integration and interaction between the senses.
 

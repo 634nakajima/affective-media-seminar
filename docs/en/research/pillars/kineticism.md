@@ -81,7 +81,7 @@ These are the examples introduced in the lecture videos. Follow the links to wat
 ## Links to the other themes
 
 - **Enactive Affectivity**: a work's movement invites the experiencer's actions, and the experiencer's actions change the work's movement. Digital Kineticism views this loop from the side of things; Enactive from the side of people.
-- **Crossmodal/Multimodal Affectivity**: movement is felt not only by sight but as sound, vibration, or air flow. Which senses present a movement, and in what combination, is a question of crossmodal design.
+- **Multimodal/Crossmodal Affectivity**: movement is felt not only by sight but as sound, vibration, or air flow. Which senses present a movement, and in what combination, is a question of crossmodal design.
 - **Hapsonics**: vibration is a "movement" that can become both sound and touch. The motion of a loudspeaker cone or the sound made by a swaying object lies where the two themes overlap.
 
 ## Questions for discussion

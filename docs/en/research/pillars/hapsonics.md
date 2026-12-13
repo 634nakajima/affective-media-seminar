@@ -81,7 +81,7 @@ These are the examples introduced in the lecture videos. Follow the links to wat
 
 ## Links to the other themes
 
-- **Crossmodal/Multimodal Affectivity**: Hapsonics is a derivative of this theme, specialized in the relation between hearing and touch. Findings on multisensory integration and crossmodal correspondences are its direct foundation.
+- **Multimodal/Crossmodal Affectivity**: Hapsonics is a derivative of this theme, specialized in the relation between hearing and touch. Findings on multisensory integration and crossmodal correspondences are its direct foundation.
 - **Enactive Affectivity**: touch is an active sense that works through reaching out and moving. A loop in which touching produces sound and sound changes touch overlaps with the enactive idea that action produces experience.
 - **Digital Kineticism**: vibration is small, fast "movement." When an object's swaying becomes sound and sound makes an object sway, the two themes become continuous.
 
