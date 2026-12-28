@@ -26,7 +26,8 @@ export default defineConfig({
               items: [
                 { text: 'キーワード・ジャンル・分野', link: '/ja/research/' },
                 { text: 'グループワーク', link: '/ja/research/groupwork' },
-                { text: '事例調査・論文読解', link: '/ja/research/survey' }
+                { text: '事例調査・論文読解', link: '/ja/research/survey' },
+                { text: '研究・制作テーマの見本', link: '/ja/research/themes' }
               ]
             },
             {
